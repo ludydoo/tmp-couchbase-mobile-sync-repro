@@ -1,0 +1,79 @@
+2026-01-28T04:15:34.056444Z  Info ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=2,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:15:34.056450Z  Info ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----
+2026-01-28T04:15:34.594194Z DB Info Obj=/DB#2/ File=Shared#1 Opening database
+2026-01-28T04:15:34.602486Z SQL Info PRAGMA cache_size=-10240; PRAGMA mmap_size=0; PRAGMA synchronous=normal; PRAGMA journal_size_limit=5242880; PRAGMA case_sensitive_like=true; PRAGMA fullfsync=ON
+2026-01-28T04:15:34.602793Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.602934Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.603132Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?"
+2026-01-28T04:15:34.603157Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:34.603193Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.603205Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.603904Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.603917Z SQL Info CREATE TEMP VIEW IF NOT EXISTS "all_default" (key,sequence,flags,version,body,extra,expiration) AS SELECT key,sequence,flags,version,body,extra,expiration from "kv_default" UNION ALL SELECT key,sequence,flags,version,body,extra,expiration from "kv_del_default"
+2026-01-28T04:15:34.605187Z SQL Info ... SELECT substr(name,4) FROM sqlite_master WHERE type='table' AND name GLOB 'kv_*' AND NOT name GLOB 'kv_del_*' AND NOT name GLOB '*:*'
+2026-01-28T04:15:34.605218Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.605227Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.605238Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.605244Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.605256Z SQL Info ... SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.605280Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.605284Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.605292Z SQL Info ... SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.606865Z DB Info [JAVA] LockManager cleaner ref cleaner thread started
+2026-01-28T04:15:34.607921Z DB Info [JAVA] Cleaner thread peer-clean-thread-1 started
+2026-01-28T04:15:34.611128Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?"
+2026-01-28T04:15:34.611316Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?
+2026-01-28T04:15:34.611933Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:34.617350Z DB Info Obj=/DB#5/ File=Shared#4 Opening database
+2026-01-28T04:15:34.620513Z SQL Info PRAGMA cache_size=-10240; PRAGMA mmap_size=0; PRAGMA synchronous=normal; PRAGMA journal_size_limit=5242880; PRAGMA case_sensitive_like=true; PRAGMA fullfsync=ON
+2026-01-28T04:15:34.620557Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620605Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620611Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?"
+2026-01-28T04:15:34.620758Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:34.620779Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620788Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620796Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620802Z SQL Info CREATE TEMP VIEW IF NOT EXISTS "all_default" (key,sequence,flags,version,body,extra,expiration) AS SELECT key,sequence,flags,version,body,extra,expiration from "kv_default" UNION ALL SELECT key,sequence,flags,version,body,extra,expiration from "kv_del_default"
+2026-01-28T04:15:34.620862Z SQL Info ... SELECT substr(name,4) FROM sqlite_master WHERE type='table' AND name GLOB 'kv_*' AND NOT name GLOB 'kv_del_*' AND NOT name GLOB '*:*'
+2026-01-28T04:15:34.620874Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620881Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620887Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620891Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.620901Z SQL Info ... SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.620913Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.620917Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.620924Z SQL Info ... SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.621157Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?"
+2026-01-28T04:15:34.621168Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?
+2026-01-28T04:15:34.621186Z SQL Info CREATE UNIQUE INDEX IF NOT EXISTS "kv_default_seqs" ON "kv_default" (sequence)
+2026-01-28T04:15:34.621193Z SQL Info Compiling SQL "SELECT null, flags, key, version, body, extra FROM "kv_default" WHERE sequence=?"
+2026-01-28T04:15:34.621202Z SQL Info ... SELECT null, flags, key, version, body, extra FROM "kv_default" WHERE sequence=?
+2026-01-28T04:15:34.621285Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:34.625052Z DB Info Obj=/DB#8/ File=Shared#7 Opening database
+2026-01-28T04:15:34.627303Z SQL Info PRAGMA cache_size=-10240; PRAGMA mmap_size=0; PRAGMA synchronous=normal; PRAGMA journal_size_limit=5242880; PRAGMA case_sensitive_like=true; PRAGMA fullfsync=ON
+2026-01-28T04:15:34.649268Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649358Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649372Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?"
+2026-01-28T04:15:34.649383Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:34.649406Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649415Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649423Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649429Z SQL Info CREATE TEMP VIEW IF NOT EXISTS "all_default" (key,sequence,flags,version,body,extra,expiration) AS SELECT key,sequence,flags,version,body,extra,expiration from "kv_default" UNION ALL SELECT key,sequence,flags,version,body,extra,expiration from "kv_del_default"
+2026-01-28T04:15:34.649528Z SQL Info ... SELECT substr(name,4) FROM sqlite_master WHERE type='table' AND name GLOB 'kv_*' AND NOT name GLOB 'kv_del_*' AND NOT name GLOB '*:*'
+2026-01-28T04:15:34.649550Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649559Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649566Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649570Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.649580Z SQL Info ... SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.649596Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:15:34.649601Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:15:34.649609Z SQL Info ... SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL
+2026-01-28T04:15:34.649895Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?"
+2026-01-28T04:15:34.649909Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?
+2026-01-28T04:15:34.649925Z SQL Info CREATE UNIQUE INDEX IF NOT EXISTS "kv_default_seqs" ON "kv_default" (sequence)
+2026-01-28T04:15:34.649931Z SQL Info Compiling SQL "SELECT null, flags, key, version, body, extra FROM "kv_default" WHERE sequence=?"
+2026-01-28T04:15:34.649940Z SQL Info ... SELECT null, flags, key, version, body, extra FROM "kv_default" WHERE sequence=?
+2026-01-28T04:15:34.650010Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:15:55.061885Z DB Info [JAVA] New thread: peer-free #1
+2026-01-28T04:15:55.062274Z DB Info [JAVA] New thread: peer-free #2
+2026-01-28T04:15:55.062363Z DB Info [JAVA] New thread: peer-free #3

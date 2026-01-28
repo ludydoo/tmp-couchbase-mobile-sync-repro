@@ -1,0 +1,27 @@
+{
+  "bootstrap": {
+    "server": "couchbase://couchbase-server",
+    "username": "sync_gateway",
+    "password": "sync_gateway_pass",
+    "use_tls_server": false
+  },
+  "api": {
+    "public_interface": ":4984",
+    "admin_interface": ":4985",
+    "metrics_interface": ":4986",
+    "admin_interface_authentication": false,
+    "metrics_interface_authentication": false,
+    "cors": {
+      "origin": ["*"],
+      "headers": ["Content-Type", "Authorization"],
+      "max_age": 1728000
+    }
+  },
+  "logging": {
+    "console": {
+      "enabled": true,
+      "log_level": "info",
+      "log_keys": ["*"]
+    }
+  }
+}

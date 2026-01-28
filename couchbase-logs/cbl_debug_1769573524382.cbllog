@@ -1,0 +1,2 @@
+2026-01-28T04:12:04.382778Z  Debug ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=0,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:12:04.382860Z  Debug ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----

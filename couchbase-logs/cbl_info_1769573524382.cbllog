@@ -1,0 +1,50 @@
+2026-01-28T04:12:04.383031Z  Info ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=2,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:12:04.383035Z  Info ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----
+2026-01-28T04:12:04.386528Z DB Info Obj=/DB#2/ File=Shared#1 Opening database
+2026-01-28T04:12:04.387605Z SQL Info PRAGMA cache_size=-10240; PRAGMA mmap_size=0; PRAGMA synchronous=normal; PRAGMA journal_size_limit=5242880; PRAGMA case_sensitive_like=true; PRAGMA fullfsync=ON
+2026-01-28T04:12:04.387656Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387709Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387717Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?"
+2026-01-28T04:12:04.387727Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:12:04.387743Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387751Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387758Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387764Z SQL Info CREATE TEMP VIEW IF NOT EXISTS "all_default" (key,sequence,flags,version,body,extra,expiration) AS SELECT key,sequence,flags,version,body,extra,expiration from "kv_default" UNION ALL SELECT key,sequence,flags,version,body,extra,expiration from "kv_del_default"
+2026-01-28T04:12:04.387917Z SQL Info ... SELECT substr(name,4) FROM sqlite_master WHERE type='table' AND name GLOB 'kv_*' AND NOT name GLOB 'kv_del_*' AND NOT name GLOB '*:*'
+2026-01-28T04:12:04.387930Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387938Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387944Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387948Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:12:04.387958Z SQL Info ... SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL
+2026-01-28T04:12:04.387969Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.387973Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:12:04.387979Z SQL Info ... SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL
+2026-01-28T04:12:04.388406Z DB Info Obj=/DB#5/ File=Shared#4 Opening database
+2026-01-28T04:12:04.389415Z SQL Info PRAGMA cache_size=-10240; PRAGMA mmap_size=0; PRAGMA synchronous=normal; PRAGMA journal_size_limit=5242880; PRAGMA case_sensitive_like=true; PRAGMA fullfsync=ON
+2026-01-28T04:12:04.389458Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389504Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389511Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?"
+2026-01-28T04:12:04.389521Z SQL Info ... SELECT sequence, flags, null, version, body, extra FROM "kv_info" WHERE key=?
+2026-01-28T04:12:04.389536Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389544Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389551Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389555Z SQL Info CREATE TEMP VIEW IF NOT EXISTS "all_default" (key,sequence,flags,version,body,extra,expiration) AS SELECT key,sequence,flags,version,body,extra,expiration from "kv_default" UNION ALL SELECT key,sequence,flags,version,body,extra,expiration from "kv_del_default"
+2026-01-28T04:12:04.389624Z SQL Info ... SELECT substr(name,4) FROM sqlite_master WHERE type='table' AND name GLOB 'kv_*' AND NOT name GLOB 'kv_del_*' AND NOT name GLOB '*:*'
+2026-01-28T04:12:04.389636Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389643Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389649Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389653Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:12:04.389662Z SQL Info ... SELECT min(expiration) FROM "kv_default" WHERE expiration IS NOT NULL
+2026-01-28T04:12:04.389674Z SQL Info ... SELECT sql FROM sqlite_master WHERE name = ? AND type = ? AND tbl_name = ?
+2026-01-28T04:12:04.389678Z SQL Info Compiling SQL "SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL"
+2026-01-28T04:12:04.389684Z SQL Info ... SELECT min(expiration) FROM "kv_del_default" WHERE expiration IS NOT NULL
+2026-01-28T04:12:04.391141Z DB Info [JAVA] LockManager cleaner ref cleaner thread started
+2026-01-28T04:12:04.391979Z DB Info [JAVA] Cleaner thread peer-clean-thread-1 started
+2026-01-28T04:12:04.395832Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?"
+2026-01-28T04:12:04.395951Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?
+2026-01-28T04:12:04.395977Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_del_default" WHERE key=?"
+2026-01-28T04:12:04.395991Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_del_default" WHERE key=?
+2026-01-28T04:12:04.397496Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?"
+2026-01-28T04:12:04.397517Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_default" WHERE key=?
+2026-01-28T04:12:04.397533Z SQL Info Compiling SQL "SELECT sequence, flags, null, version, body, length(extra) FROM "kv_del_default" WHERE key=?"
+2026-01-28T04:12:04.397543Z SQL Info ... SELECT sequence, flags, null, version, body, length(extra) FROM "kv_del_default" WHERE key=?

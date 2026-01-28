@@ -1,0 +1,12 @@
+2026-01-28T04:12:04.382963Z  Verbose ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=1,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:12:04.382971Z  Verbose ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----
+2026-01-28T04:12:04.386500Z DB Verbose Obj=/Shared#1/ Path=/data/data/com.example.syncrepo/files/db-instance-3.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:12:04.387901Z DB Verbose Obj=/Collection#3/ DB=DB#2 Instantiated
+2026-01-28T04:12:04.387964Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:12:04.387985Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:12:04.388399Z DB Verbose Obj=/Shared#4/ Path=/data/data/com.example.syncrepo/files/db-instance-1.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:12:04.389610Z DB Verbose Obj=/Collection#6/ DB=DB#5 Instantiated
+2026-01-28T04:12:04.389669Z DB Verbose Obj=/DB#5/ Next expiration time is 0
+2026-01-28T04:12:04.389689Z DB Verbose Obj=/DB#5/ Next expiration time is 0
+2026-01-28T04:12:04.647485Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#7/ Added doc change notifier 0xb4000073f8d2eba0 for 'order-doc-16'
+2026-01-28T04:12:04.650266Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#8/ Added doc change notifier 0xb4000073f8d2caa0 for 'order-doc-16'

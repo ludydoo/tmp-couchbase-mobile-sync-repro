@@ -1,0 +1,71 @@
+services:
+  couchbase-server:
+    image: couchbase:8.0.0
+    container_name: couchbase-server
+    ports:
+      - "8091:8091"   # Web UI
+      - "8092:8092"   # Views
+      - "8093:8093"   # Query
+      - "8094:8094"   # Search
+      - "11210:11210" # Data (KV)
+    volumes:
+      - couchbase-data:/opt/couchbase/var
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8091/pools"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    networks:
+      - couchbase-network
+
+  couchbase-setup:
+    image: couchbase:8.0.0
+    container_name: couchbase-setup
+    depends_on:
+      couchbase-server:
+        condition: service_healthy
+    volumes:
+      - ./setup-couchbase.sh:/setup-couchbase.sh
+    entrypoint: ["/bin/bash", "/setup-couchbase.sh"]
+    networks:
+      - couchbase-network
+
+  sync-gateway:
+    image: couchbase/sync-gateway:4.0.2-enterprise
+    container_name: sync-gateway
+    depends_on:
+      couchbase-setup:
+        condition: service_completed_successfully
+    ports:
+      - "4984:4984"   # Public API
+      - "4985:4985"   # Admin API
+      - "4986:4986"   # Metrics
+    volumes:
+      - ./sync-gateway-config.json:/etc/sync_gateway/sync_gateway.json
+    command: ["/etc/sync_gateway/sync_gateway.json"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:4985/"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks:
+      - couchbase-network
+
+  sync-gateway-setup:
+    image: curlimages/curl:latest
+    container_name: sync-gateway-setup
+    depends_on:
+      sync-gateway:
+        condition: service_healthy
+    volumes:
+      - ./setup-sync-gateway.sh:/setup-sync-gateway.sh
+    entrypoint: ["/bin/sh", "/setup-sync-gateway.sh"]
+    networks:
+      - couchbase-network
+
+volumes:
+  couchbase-data:
+
+networks:
+  couchbase-network:
+    driver: bridge

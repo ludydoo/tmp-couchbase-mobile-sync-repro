@@ -1,0 +1,19 @@
+2026-01-28T04:15:34.056394Z  Verbose ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=1,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:15:34.056400Z  Verbose ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----
+2026-01-28T04:15:34.594144Z DB Verbose Obj=/Shared#1/ Path=/data/data/com.example.syncrepo/files/db-instance-1.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:15:34.604551Z DB Verbose Obj=/Collection#3/ DB=DB#2 Instantiated
+2026-01-28T04:15:34.605272Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:15:34.605298Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:15:34.617335Z DB Verbose Obj=/Shared#4/ Path=/data/data/com.example.syncrepo/files/db-instance-2.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:15:34.620849Z DB Verbose Obj=/Collection#6/ DB=DB#5 Instantiated
+2026-01-28T04:15:34.620908Z DB Verbose Obj=/DB#5/ Next expiration time is 0
+2026-01-28T04:15:34.620929Z DB Verbose Obj=/DB#5/ Next expiration time is 0
+2026-01-28T04:15:34.621210Z DB Verbose VectorRecord: Loading more data (which=2) of 'order-doc-16'
+2026-01-28T04:15:34.625039Z DB Verbose Obj=/Shared#7/ Path=/data/data/com.example.syncrepo/files/db-instance-3.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:15:34.649504Z DB Verbose Obj=/Collection#9/ DB=DB#8 Instantiated
+2026-01-28T04:15:34.649589Z DB Verbose Obj=/DB#8/ Next expiration time is 0
+2026-01-28T04:15:34.649614Z DB Verbose Obj=/DB#8/ Next expiration time is 0
+2026-01-28T04:15:34.649947Z DB Verbose VectorRecord: Loading more data (which=2) of 'order-doc-16'
+2026-01-28T04:15:35.006870Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#10/ Added doc change notifier 0xb4000073f8d2e960 for 'order-doc-16'
+2026-01-28T04:15:35.018334Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#11/ Added doc change notifier 0xb4000073f8d2c1a0 for 'order-doc-16'
+2026-01-28T04:15:35.019689Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#12/ Added doc change notifier 0xb4000073f8d2a520 for 'order-doc-16'

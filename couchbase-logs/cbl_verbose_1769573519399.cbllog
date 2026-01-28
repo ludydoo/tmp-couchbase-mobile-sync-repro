@@ -1,0 +1,13 @@
+2026-01-28T04:11:59.399414Z  Verbose ---- serialNo=1,logDirectory=/storage/emulated/0/Android/data/com.example.syncrepo/files/Download/couchbase-logs,fileLogLevel=1,fileMaxSize=524288,fileMaxCount=9 ----
+2026-01-28T04:11:59.399419Z  Verbose ---- CouchbaseLite Android v4.0.0-81@36 (EE/release, Commit/7e50dc9592@428950ddf288 Core/4.0.0 (94) at 2025-10-21T16:31:40.609320990Z) on Java; Android 15; Pixel Tablet ----
+2026-01-28T04:11:59.406699Z DB Verbose Obj=/Shared#1/ Path=/data/data/com.example.syncrepo/files/db-instance-1.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:11:59.409153Z DB Verbose Obj=/Shared#3/ Path=/data/data/com.example.syncrepo/files/db-instance-3.cblite2/db.sqlite3 Instantiated
+2026-01-28T04:11:59.410867Z DB Verbose Obj=/Collection#5/ DB=DB#2 Instantiated
+2026-01-28T04:11:59.410998Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:11:59.411021Z DB Verbose Obj=/DB#2/ Next expiration time is 0
+2026-01-28T04:11:59.416433Z DB Verbose Obj=/Collection#6/ DB=DB#4 Instantiated
+2026-01-28T04:11:59.416510Z DB Verbose Obj=/DB#4/ Next expiration time is 0
+2026-01-28T04:11:59.416536Z DB Verbose Obj=/DB#4/ Next expiration time is 0
+2026-01-28T04:11:59.417831Z DB Verbose VectorRecord: Loading more data (which=2) of 'order-doc-15'
+2026-01-28T04:11:59.789707Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#7/ Added doc change notifier 0xb4000073f8d2cda0 for 'order-doc-15'
+2026-01-28T04:11:59.791252Z Changes Verbose Obj=/N8litecore15SequenceTrackerE#8/ Added doc change notifier 0xb4000073f8d2d760 for 'order-doc-15'
