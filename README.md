@@ -16,11 +16,6 @@ Minimal reproduction environment for Couchbase Lite sync issues with 3 independe
 make up          # Start Couchbase Server + Sync Gateway
 ```
 
-Wait ~30s for Couchbase to initialize. Verify with:
-```bash
-make test-sg     # Should return Sync Gateway info
-```
-
 ### 2. Setup Emulator
 
 ```bash
@@ -38,6 +33,31 @@ Open in Android Studio and run on emulator.
 - Add items with Apple/Banana/Orange buttons
 - Modify quantities with +/- buttons
 - Delete items with × button
+
+## Bug Reproduction Scenario
+
+### Test Setup
+
+Three instances ("dev1", "dev2", "dev3") are connected to Sync Gateway and operating on the same document.
+
+### Steps to Reproduce
+
+1. All devices are online. dev1 adds an item to the order — the document syncs correctly to all devices.
+2. dev2 and dev3 go offline (click **Stop**).
+3. dev2 modifies the order.
+4. dev3 independently modifies the order.
+5. dev2 comes back online; its changes sync correctly to dev1 and dev2.
+6. dev3 comes back online. It receives some changes, but its local state diverges from dev1/dev2.
+
+### Observed Outcomes
+
+- If **dev3** performs another mutation, the document eventually converges across all devices.
+- If **dev1 or dev2** performs a mutation after dev3 comes online, the document **never converges again** — all devices remain in divergent states.
+
+### Recordings
+
+- [Recording 1](Screen%20Recording%202026-01-28%20at%209.54.00%E2%80%AFAM.mov)
+- [Recording 2](Screen%20Recording%202026-01-28%20at%209.54.42%E2%80%AFAM.mov)
 
 ## Logs
 
